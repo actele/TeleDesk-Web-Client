@@ -11,10 +11,35 @@ build/
 logs/
 *.log
 
+# Test and tool caches
+coverage/
+.cache/
+.turbo/
+.parcel-cache/
+.eslintcache
+*.tsbuildinfo
+
 # Editor / IDE
 .vscode/
 .idea/
+.fleet/
+.history/
 *.swp
+*.swo
+*~
+
+# OS / local overrides
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.local
+
+# Temporary and merge artefacts
+*.orig
+*.rej
+*.bak
+*.tmp
+*.temp
 
 # CodeFree workspace
 .codefree/
