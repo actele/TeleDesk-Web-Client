@@ -1,3 +1,20 @@
 .DS_Store
+
+# Local environment files
+.env
+.env.*
+
+# Dependencies, build and log output
+node_modules/
+dist/
+build/
+logs/
+*.log
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
 # CodeFree workspace
 .codefree/
